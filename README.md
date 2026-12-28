@@ -1,45 +1,63 @@
-# 从语义嵌入到情境定价：A 股公告叙事的因子构建与市场反应研究
+# 新闻因子挖掘 (Datamining Groupwork)
 
-**基于财联社公司电报的实证检验 · 数据挖掘课程小组作业**
+基于财联社公司电报历史新闻（2022-01-01 ~ 2026-08-08）与 `BAAI/bge-small-zh-v1.5` 中文句向量模型构造的 A 股日频新闻情绪因子及回测框架。
 
-晚间发布一条回购公告，等到次日开盘再买入，还有多少选股价值？我们把每日公司电报转成个股因子，区分开盘前已经发生的价格变化与开盘后可以参与的收益。
+## 项目结构
 
-## 四个分支，三步研究
+```text
+├── src/
+│   ├── get_news.py            # 按日抓取财联社公司电报新闻
+│   ├── readnprocess_data.py   # 新闻清洗、股票名称/代码映射并按日拆分
+│   ├── calculate_factor.py    # 向量化、主题原型方向轴打分、EMA 递归生成日频因子
+│   ├── backtest.py            # 全 A 股行情抓取与 Alphalens 回测分析
+│   └── visualize_prototype_umap.py  # 25 组利好/利空配对原型的 UMAP 可分性检查
+├── data/
+│   ├── rawdata/               # 财联社历史新闻与股票代码
+│   ├── processed_data/        # 清洗映射后的日频新闻
+│   ├── factor/                # 日频情绪因子
+│   ├── cache/                 # 句向量与行情缓存（news_embeddings.npy 使用 Git LFS）
+│   └── backtest/              # 回测图表与明细（factor_data.csv 使用 Git LFS）
+└── .gitignore
+```
 
-| 分支 | 研究内容 | 原始材料 |
-| --- | --- | --- |
-| [base](https://github.com/dmhhh1231/Data_mining_Group_work/tree/base) | 清洗电报、匹配股票，用 DeepSeek 生成 128 对正负参照文本，通过 BGE 相似度构建日频情绪因子。 | [因子构造说明](https://github.com/dmhhh1231/Data_mining_Group_work/blob/base/因子构造说明.md) |
-| [initial-improvement](https://github.com/dmhhh1231/Data_mining_Group_work/tree/initial-improvement) | 加入公司事件原型和 A 股语料，统一从新闻发布日之后的首个交易日开盘计算收益。 | [Datamining_groupwork](https://github.com/njuyhcai-ops/Datamining_groupwork) |
-| [sentiment-and-attention](https://github.com/dmhhh1231/Data_mining_Group_work/tree/sentiment-and-attention) | 固定股票池，对比词典情绪、弱监督分类和报道频率，检验新闻信号的来源。 | [2026_DataMining](https://github.com/ruonan-g/2026_DataMining) |
-| [final-factor](https://github.com/dmhhh1231/Data_mining_Group_work/tree/final-factor) | 沿用初步改进版的语义向量，用历史五日超额收益训练文本网络，再用 14 项个股与行业特征调节 32 维语义表示。 | [narrative_upgrade_github](https://github.com/WhatcanIsayout/narrative_upgrade_github) |
+## 因子构造流程
 
-**第一步，提取字面语义。** 公司事件原型的隔夜 ICIR 为 1.994，开盘至收盘降至 0.112。到次日开盘时，市场往往已消化了相当一部分字面情绪。
+1. **数据清洗与映射**：将财联社电报通过标题与正文括号前缀映射到 6 位股票代码（`data/processed_data/`）。
+2. **句向量编码**：使用 `BAAI/bge-small-zh-v1.5` 将新闻 `content` 与 25 组对称利好/利空多句原型模板编码为单位向量。
+3. **情绪打分**：
+   - 每组主题取多句原型质心并归一化为 $(\bar{p}_k, \bar{n}_k)$；
+   - 选择与新闻最接近的主题组 $k^* = \arg\max_k \max(x \cdot \bar{p}_k, x \cdot \bar{n}_k)$；
+   - 在该主题的归一化方向轴 $d_{k^*} = \text{normalize}(\bar{p}_{k^*} - \bar{n}_{k^*})$ 上投影得到情绪得分 $s(x) = x \cdot d_{k^*}$。
+4. **日频聚合与递归**：
+   - 按 `(股票, 自然日)` 对当日新闻得分求和得到当日信号；
+   - 按自然日递归：$\text{factor}_t = 0.31 \cdot \text{factor}_{t-1} + 0.9 \cdot \text{signal}_t$。
+5. **回测评估**：使用前复权全 A 股收盘价与 `alphalens`（1D / 5D / 10D，5 分组）评估 IC、分组收益与换手率。
 
-**第二步，拆分情绪和关注度。** 在同一活跃股票池中，反向关注度对未来五日收益的排序能力强于固定情绪标签，但单独交易仍难覆盖成本。
-
-**第三步，结合行情解读公告。** 先让模型学习哪些语义与开盘后的相对收益相关，再根据发布前的股价位置和行业强弱，调整同类消息对不同股票的评分。
-
-## 样本外结果
-
-2023 年 1 月至 2026 年 8 月，使用 BGE 语义向量，每五个交易日换仓。下表沿用最终模型分支的统一回测口径。
-
-| 方案 | 五日 ICIR | 多空 Sharpe | 扣费后多空年化价差 |
-| --- | ---: | ---: | ---: |
-| A 股字面语义基线 | 0.105 | −0.77 | −9.50% |
-| Idea 1 · 市场监督纯文本模型 | 0.592 | 0.35 | 5.00% |
-| Idea 2 · 情境调制模型 | **0.713** | **1.16** | **26.16%** |
-
-多空价差来自最高分组与最低分组的收益差，已扣佣金、滑点和印花税，未计融券费及券源限制。最终模型的多头年化净超额仅为 **0.51%**，主要价值在于识别潜在落后股。[查看回测明细](https://github.com/dmhhh1231/Data_mining_Group_work/tree/final-factor/results)
-
-## 如何查看
-
-main 分支提供项目导航。各阶段的代码、数据和说明保存在对应分支中。完整下载大文件需安装 [Git LFS](https://git-lfs.com/)。如只需查看代码，可先在 GitHub 页面切换分支。
-
-复现最终模型时，需同时准备初步改进版的数据。安装 Git LFS 后，在同一目录下执行以下命令，再按 [final-factor 的说明](https://github.com/dmhhh1231/Data_mining_Group_work/blob/final-factor/README.md) 安装依赖并运行回测。
+## 运行步骤
 
 ```bash
-git lfs install
-git clone --single-branch -b initial-improvement https://github.com/dmhhh1231/Data_mining_Group_work.git Datamining_groupwork-main
-git clone --single-branch -b final-factor https://github.com/dmhhh1231/Data_mining_Group_work.git final-factor
-cd final-factor
+# 1. 抓取财联社历史新闻
+python src/get_news.py
+
+# 2. 清洗、映射股票代码并按日保存
+python src/readnprocess_data.py
+
+# 3. 计算日频情绪因子
+python src/calculate_factor.py
+
+# 4. 运行回测并生成图表
+python src/backtest.py
+
+# 5. （可选）绘制 25 组利好/利空配对原型的 UMAP 图并输出分离度诊断
+python -m pip install umap-learn
+python src/visualize_prototype_umap.py
 ```
+
+第 5 步读取 `data/cache/dict_proto_embeddings.npy`，不会重新编码模型。默认输出到
+`data/visualization/prototype_umap.png`，并在同目录生成逐点坐标 CSV 和
+`prototype_umap_metrics.json`。可用 `--metric cosine`、`--n-neighbors` 等参数检查降维结论的敏感性。
+
+## 备注
+
+- 原始新闻、处理后数据、日频因子、缓存和回测明细均已纳入仓库。`data/cache/news_embeddings.npy` 与 `data/backtest/factor_data.csv` 超过 GitHub 单文件 100MB 限制，使用 Git LFS 存储；克隆后请先安装 Git LFS 并执行 `git lfs pull`。
+- 若更新了 `src/calculate_factor.py` 中的多句原型模板并希望用 `BAAI/bge-small-zh-v1.5` 重新编码，删除本地 `data/cache/dict_proto_embeddings.npy` 后重新运行即可。

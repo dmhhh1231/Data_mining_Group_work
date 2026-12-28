@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+.venv-backtest/
+venv/
+env/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local caches & temporary deps (rebuildable)
+.open_price_cache/
+.pip_tmp/
+.pydeps/
+
+# Reports (excluded from upload)
+研究报告.docx
+报告_蔡易航部分.md
+报告_公告情绪因子改进部分.md
+报告_公告情绪因子改进部分.pdf
