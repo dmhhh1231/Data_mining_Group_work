@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+# 若本地重新编码了完整 431MB BGE 向量，不推到 GitHub（复用原仓库 Git LFS）
+cache/news_bge512.npy

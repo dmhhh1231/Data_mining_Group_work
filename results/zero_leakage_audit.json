@@ -1,0 +1,10 @@
+{
+  "strict_t_plus_1_news_date_lt_signal_date": true,
+  "strict_context_obs_date_lt_signal_date": true,
+  "walk_forward_purge_gap_strictly_satisfied": true,
+  "oos_2023_2026_zero_missing_preds": true,
+  "in_sample_2022_strictly_excluded_from_oos_preds": true,
+  "text_shuffle_sanity_fm_t_insignificant": true,
+  "real_film_beats_shuffled_net_return_by_gt_9pct": true,
+  "exact_baseline_replication_bge_and_jina": true
+}

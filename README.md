@@ -1,45 +1,57 @@
-# 从语义嵌入到情境定价：A 股公告叙事的因子构建与市场反应研究
+# 公告叙事因子改进（基于 baseline by cyh）
 
-**基于财联社公司电报的实证检验 · 数据挖掘课程小组作业**
+在 **baseline by cyh** 的完全相同数据、严格 `T+1` 开盘执行规则和统一实盘扣费标准（买 11 bps / 卖 21→16 bps，无融券费，5 日换仓）下，做了两步递进改进：
 
-晚间发布一条回购公告，等到次日开盘再买入，还有多少选股价值？我们把每日公司电报转成个股因子，区分开盘前已经发生的价格变化与开盘后可以参与的收益。
+---
 
-## 四个分支，三步研究
+## 两个核心 Idea
 
-| 分支 | 研究内容 | 原始材料 |
-| --- | --- | --- |
-| [base](https://github.com/dmhhh1231/Data_mining_Group_work/tree/base) | 清洗电报、匹配股票，用 DeepSeek 生成 128 对正负参照文本，通过 BGE 相似度构建日频情绪因子。 | [因子构造说明](https://github.com/dmhhh1231/Data_mining_Group_work/blob/base/因子构造说明.md) |
-| [initial-improvement](https://github.com/dmhhh1231/Data_mining_Group_work/tree/initial-improvement) | 加入公司事件原型和 A 股语料，统一从新闻发布日之后的首个交易日开盘计算收益。 | [Datamining_groupwork](https://github.com/njuyhcai-ops/Datamining_groupwork) |
-| [sentiment-and-attention](https://github.com/dmhhh1231/Data_mining_Group_work/tree/sentiment-and-attention) | 固定股票池，对比词典情绪、弱监督分类和报道频率，检验新闻信号的来源。 | [2026_DataMining](https://github.com/ruonan-g/2026_DataMining) |
-| [final-factor](https://github.com/dmhhh1231/Data_mining_Group_work/tree/final-factor) | 沿用初步改进版的语义向量，用历史五日超额收益训练文本网络，再用 14 项个股与行业特征调节 32 维语义表示。 | [narrative_upgrade_github](https://github.com/WhatcanIsayout/narrative_upgrade_github) |
+1. **Idea 1（市场监督语义映射）**：
+   - `baseline by cyh` 从语义向量到标量打分（`mean_diff` / 合成新闻 `LR`）完全靠人工样例，没看过市场真实收益，结果全打在已经定价完的隔夜跳空上，开盘后几乎失效。
+   - **做法**：保留同样的语义向量，用一个极简的 `d → 32 → 1` 小网络，按严格滚动样本外（Walk-Forward + Purge Gap）直接学习开盘后 5 日真实超额收益。
+2. **Idea 2（公告叙事 × 市场环境融合）**：
+   - 同一句话在不同股票/板块环境下意思完全相反（例如“回购”低位发大涨 `+135 bps`，高位发反而跌 `−58 bps`；“AI 战略合作”高位发暴跌 `−159 bps`）。
+   - **做法**：提取开盘前（$\le D-1$）的个股特质股价、行业板块强弱、个股板块内相对强弱共 14 个环境特征，通过 FiLM 调制直接作用于 Idea 1 的 **32 维语义中间层**（而非最终标量），让模型根据环境动态解读公告。
 
-**第一步，提取字面语义。** 公司事件原型的隔夜 ICIR 为 1.994，开盘至收盘降至 0.112。到次日开盘时，市场往往已消化了相当一部分字面情绪。
+---
 
-**第二步，拆分情绪和关注度。** 在同一活跃股票池中，反向关注度对未来五日收益的排序能力强于固定情绪标签，但单独交易仍难覆盖成本。
+## 成绩提升一览（严格样本外，统一实盘扣费 + 5日换仓）
 
-**第三步，结合行情解读公告。** 先让模型学习哪些语义与开盘后的相对收益相关，再根据发布前的股价位置和行业强弱，调整同类消息对不同股票的评分。
+### 主实验：BGE-512（2023–2026 样本外 3.6 年，原基线 `EMA 0.31` 口径）
 
-## 样本外结果
+| 方案 | 事件日 5D IC (NW $t$) | 活跃池 5D IC (`ICIR`) | 5日多空毛年化 | **5日多空扣费净年化** | **净夏普** |
+|---|---:|---:|---:|---:|---:|
+| **baseline by cyh** (`ashare\|mean_diff`) | +0.0282 (+4.72) | +0.0078 (0.105) | +16.98% | **−9.50%** | **−0.77** |
+| **+ Idea 1**（市场监督语义瓶颈） | **+0.0774 (+11.79)** | **+0.0448 (0.592)** | **+31.14%** | **+5.00%** | **+0.35** |
+| **+ Idea 2**（弱环境：仅板块+市值，单用亏 −13.8%） | +0.0893 (+10.02) | +0.0565 (0.503) | +35.47% | **+9.40%** | **+0.47** |
+| **+ Idea 2**（完整版：个股+板块+相对强弱融合） | **+0.1372 (+13.46)** | **+0.0919 (0.713)** | **+51.68%** | **+26.16%** | **+1.16** |
 
-2023 年 1 月至 2026 年 8 月，使用 BGE 语义向量，每五个交易日换仓。下表沿用最终模型分支的统一回测口径。
+> 补充：完整版在 `EMA 0.80` 低换手口径下 **2023–2026 连续四年净夏普全正**（`+0.73 / +1.40 / +1.43 / +0.22`），过滤开盘涨跌停与停牌后净年化仍有 **`+16.49%`**（Net Sharpe `+0.81`）。
 
-| 方案 | 五日 ICIR | 多空 Sharpe | 扣费后多空年化价差 |
-| --- | ---: | ---: | ---: |
-| A 股字面语义基线 | 0.105 | −0.77 | −9.50% |
-| Idea 1 · 市场监督纯文本模型 | 0.592 | 0.35 | 5.00% |
-| Idea 2 · 情境调制模型 | **0.713** | **1.16** | **26.16%** |
+### 跨模型验证：Jina-v3（1024 维，2025 Q2–Q4 样本外）
 
-多空价差来自最高分组与最低分组的收益差，已扣佣金、滑点和印花税，未计融券费及券源限制。最终模型的多头年化净超额仅为 **0.51%**，主要价值在于识别潜在落后股。[查看回测明细](https://github.com/dmhhh1231/Data_mining_Group_work/tree/final-factor/results)
+| 方案 | 事件日 5D IC | 活跃池 5D IC (`ICIR`) | 5日多空毛年化 | 5日多空扣费净年化 |
+|---|---:|---:|---:|---:|
+| **baseline by cyh** (`Jina\|ashare\|mean_diff`) | +0.0047 | −0.0280 (−0.459) | −24.63% | −50.11% |
+| **+ Idea 1**（市场监督语义瓶颈） | **+0.0725** | **+0.0414 (+0.523)** | **+17.18%** | **−7.43%** |
+| **+ Idea 2**（叙事 × 环境融合） | **+0.1391** | **+0.0952 (+0.842)** | **+19.86%** | **−4.55%** |
 
-## 如何查看
+---
 
-main 分支提供项目导航。各阶段的代码、数据和说明保存在对应分支中。完整下载大文件需安装 [Git LFS](https://git-lfs.com/)。如只需查看代码，可先在 GitHub 页面切换分支。
+## 快速复现指南
 
-复现最终模型时，需同时准备初步改进版的数据。安装 Git LFS 后，在同一目录下执行以下命令，再按 [final-factor 的说明](https://github.com/dmhhh1231/Data_mining_Group_work/blob/final-factor/README.md) 安装依赖并运行回测。
+本包已精简打包全部 14 维市场环境特征与样本外预测缓存（总大小 < 80 MB，单文件 < 28 MB，无需 Git LFS），**直接放入 `Datamining_groupwork-main/` 内部或同级目录**即可运行（也可通过 `export BASE_REPO=/path/to/Datamining_groupwork-main` 指定路径）：
 
 ```bash
-git lfs install
-git clone --single-branch -b initial-improvement https://github.com/dmhhh1231/Data_mining_Group_work.git Datamining_groupwork-main
-git clone --single-branch -b final-factor https://github.com/dmhhh1231/Data_mining_Group_work.git final-factor
-cd final-factor
+# 1. 直接复现全部统一费率回测、机制案例与 6 张高清图表（使用内置 OOS 缓存，约 20 秒）
+python src/05_backtests_and_mechanism.py --skip-train
+python src/06_audit_and_visualize.py
+
+# 2. （可选）从零重训 Idea 1 & Idea 2 全部滚动样本外模型（需原仓库 git lfs pull BGE 向量）
+python src/03_idea1_market_supervised_semantic.py
+python src/04_idea2_narrative_context_fusion.py
+python src/05_backtests_and_mechanism.py
 ```
+
+- `报告_公告叙事市场监督与环境交互改进.md`：完整严谨实验报告（含全部消融、零泄漏审计与机制案例）
+- `results/figures/`：6 张汇报用高清图表
