@@ -34,3 +34,12 @@
 ## 如何查看
 
 main 分支提供项目导航。各阶段的代码、数据和说明保存在对应分支中。完整下载大文件需安装 [Git LFS](https://git-lfs.com/)。如只需查看代码，可先在 GitHub 页面切换分支。
+
+复现最终模型时，需同时准备初步改进版的数据。安装 Git LFS 后，在同一目录下执行以下命令，再按 [final-factor 的说明](https://github.com/dmhhh1231/Data_mining_Group_work/blob/final-factor/README.md) 安装依赖并运行回测。
+
+```bash
+git lfs install
+git clone --single-branch -b initial-improvement https://github.com/dmhhh1231/Data_mining_Group_work.git Datamining_groupwork-main
+git clone --single-branch -b final-factor https://github.com/dmhhh1231/Data_mining_Group_work.git final-factor
+cd final-factor
+```
