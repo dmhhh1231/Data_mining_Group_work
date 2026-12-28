@@ -1,0 +1,415 @@
+﻿factor,factor_label,group,role,window,frequency,strategy,ann_ret,ann_vol,sharpe,mdd,n,value
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,gross_spread,0.1868356880619217,0.1038761949976906,1.7986381583006141,-0.08093848705747708,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,gross_long,0.14897168645772885,0.2501886744202167,0.5954373706282009,-0.2789202492578917,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,gross_short_leg,0.03786400160419292,0.271197023006998,0.13961805769238061,-0.37471461211654544,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,excess_long_vs_active,0.07654909848762351,0.04658111558174323,1.6433504765099654,-0.035157920302877343,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,net_spread_fee,-0.06742862441584956,0.10410030750577307,-0.6477274278186947,-0.30047703772067524,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,net_long_fee,0.009318743782953914,0.25029788194668384,0.037230613820930805,-0.42344266656696405,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,net_short_leg_fee,-0.07674736819880346,0.27120178449351556,-0.28298990857354955,-0.4738215672556676,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,net_long_excess_fee,-0.06310384418715143,0.04676417140768111,-1.3494058012281276,-0.22311030780582441,174,
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.37070573028159065
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,win_rate,,,,,174,0.6264367816091954
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.996915914046006
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.8171347966425073
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.8140507106885133
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.27708917197375976
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.22740351151388172
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5044926834876415
+NAR_8,NAR_8（δ=0.8）,attention,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,gross_spread,0.1842561482336693,0.10157528092086765,1.8139861053125146,-0.07874589783197705,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,gross_long,0.1458834096089936,0.25046959913744254,0.5824395859273189,-0.2769566925565481,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,gross_short_leg,0.03837273862467577,0.27233691890168865,0.1409017138749668,-0.3968559840773884,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,excess_long_vs_active,0.07346082163888826,0.04652935162690874,1.5788060454383075,-0.034628495132827064,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,net_spread_fee,-0.07092414808628376,0.10181029282027329,-0.6966304302010687,-0.2973597933836247,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,net_long_fee,0.0061037559981730605,0.25058442484020327,0.02435808211969041,-0.42066637051199063,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,net_short_leg_fee,-0.07702790408445681,0.2723175774747967,-0.2828605659566204,-0.4933157632763855,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,net_long_excess_fee,-0.06631883197193225,0.046733833764006825,-1.419075359980616,-0.22565983499169584,174,
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.3655875957017248
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,win_rate,,,,,174,0.6206896551724138
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.9978301874136503
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.8227934070615214
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.8206235944751716
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.2773405825611519
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.22896952918478675
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5063101117459385
+NAR_binary,NAR_binary（二值）,attention,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,gross_spread,0.1353778069948915,0.08498477273031017,1.592965453052373,-0.06904230284016533,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,gross_long,0.15194682488744893,0.2507773864472858,0.6059032157566114,-0.26953040689044894,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,gross_short_leg,-0.01656901789255751,0.26494290060058634,-0.06253807086356343,-0.4541637505743048,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,excess_long_vs_active,0.07952423691734367,0.04527673479478858,1.756403973868209,-0.03345868939336605,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,net_spread_fee,-0.13301046399163868,0.08524233433925998,-1.5603803558718143,-0.414605728885885,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,net_long_fee,0.01577945919223585,0.25086040689046557,0.0629013537362463,-0.4009263167860635,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,net_short_leg_fee,-0.1487899231838746,0.26489484892673204,-0.5616942865696448,-0.5743301883081576,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,net_long_excess_fee,-0.05664312877786943,0.045419926207087985,-1.2470986526840726,-0.21774878929953434,174,
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.268606759910499
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,win_rate,,,,,174,0.6091954022988506
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.9721502924421268
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.9421335673188117
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.9142838597609388
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.27017334463335935
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.26234306605420055
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.53251641068756
+NAR_5,NAR_5（δ=0.5）,attention,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,gross_spread,0.041487901727471105,0.09866756009110467,0.42048168302898403,-0.11078907650093073,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,gross_long,0.07160099277960158,0.21720678347394556,0.3296443676133636,-0.24033878623461913,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,gross_short_leg,-0.030113091052130447,0.2609161107061694,-0.11541292322129659,-0.4351688566900873,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,excess_long_vs_active,-0.0008215951905037181,0.06813806417642986,-0.012057800591111043,-0.08315996438434736,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,net_spread_fee,-0.21512538457920657,0.09879157038110015,-2.177568225197099,-0.5330203207509157,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,net_long_fee,-0.05144454445937927,0.21731455015398207,-0.23672848607204316,-0.37678895591756423,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,net_short_leg_fee,-0.16368084011982723,0.2608745105281324,-0.6274313262283097,-0.569764162140876,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,net_long_excess_fee,-0.12386713242948458,0.06814572542961575,-1.8176801501279876,-0.35357749443453235,174,
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.08231726533228394
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,win_rate,,,,,174,0.5689655172413793
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.8788315928806603
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.9516624454125647
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.8304940382932249
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.24413797071226365
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.26501537513431894
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5091533458465826
+NAR_daily,NAR_daily（当日）,attention,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,gross_spread,0.09280049407593732,0.0912782814491777,1.0166766135666914,-0.07221391741973071,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,gross_long,0.07595736098656557,0.2505074208029152,0.30321401554936145,-0.2857096140031755,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,gross_short_leg,0.01684313308937176,0.2354152834740906,0.07154647243293992,-0.41005296221598964,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,excess_long_vs_active,0.0035347730164602873,0.05700686947116286,0.06200608890211671,-0.07824144501562491,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,net_spread_fee,-0.1552854293983346,0.09153891187077279,-1.696387101668348,-0.44637137564799545,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,net_long_fee,-0.05030099071215461,0.2505592243414288,-0.20075489475339015,-0.41671812269604525,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,net_short_leg_fee,-0.10498443868617992,0.23539829796877607,-0.4459863966395601,-0.5106350213489128,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,net_long_excess_fee,-0.12272357868225993,0.05720718733553793,-2.1452475536412585,-0.3534184267157635,174,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.18412796443638357
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,win_rate,,,,,174,0.5747126436781609
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.9019611315751233
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.868331145969933
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.770292277545056
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.2505126025768258
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.24172137257053908
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.4922339751473648
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,gross_spread,0.025352079531403098,0.11712125498989702,0.21646010823219056,-0.20763442605431426,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,gross_long,0.07779376039235626,0.2534479688371591,0.30694173936086633,-0.29146904101418125,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,gross_short_leg,-0.052441680860953195,0.2786095813270972,-0.1882264084786979,-0.5469869646752787,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,excess_long_vs_active,0.0053711724222509855,0.059248966546682526,0.09065428032434987,-0.08077004842998203,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,net_spread_fee,-0.2348428333644548,0.11723889923203774,-2.0031135988376763,-0.5684738016595787,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,net_long_fee,-0.05287449640753522,0.2534980050157241,-0.20857953656974734,-0.3819762925793182,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,net_short_leg_fee,-0.18196833695691964,0.27857997737436657,-0.6531996257304004,-0.6376482238653303,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,net_long_excess_fee,-0.12529708437764053,0.05930099003464118,-2.112900379984334,-0.35690587087212633,174,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.05030174510199028
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,win_rate,,,,,174,0.47701149425287354
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.9330567978654086
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.9235641390654511
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.85662093693086
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.25926241428549907
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.256997333523743
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5162597478092419
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,gross_spread,0.01746462243370968,0.11380620064448362,0.153459322381449,-0.1994427433033542,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,gross_long,0.08030670168341728,0.2546509077373694,0.31535996630430413,-0.3010852100657738,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,gross_short_leg,-0.06284207924970761,0.2783214080108352,-0.2257895995095754,-0.5536002331577998,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,excess_long_vs_active,0.007884113713311968,0.05851179479329572,0.1347440074460907,-0.06747116835878486,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,net_spread_fee,-0.23378241980401188,0.11396867816121795,-2.0512865778201594,-0.5726007566795782,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,net_long_fee,-0.04412719311885883,0.25469757906626933,-0.1732532883925742,-0.4048455970299376,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,net_short_leg_fee,-0.189655226685153,0.27831359448760085,-0.6814443506948502,-0.6407900425952295,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,net_long_excess_fee,-0.11654978108896409,0.05854487241713559,-1.9907769250659595,-0.3382032432688463,174,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.034652028638312855
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,win_rate,,,,,174,0.5287356321839081
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.8884812630825332
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.9039080619002793
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.7923893249828127
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.24689264841721445
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.251613387768741
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.4985060361859553
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,gross_spread,0.12014930828714124,0.09009070707109293,1.3336481885121434,-0.07487676266067256,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,gross_long,0.07687717371032744,0.25287093454241516,0.3040174381822142,-0.3065317779113429,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,gross_short_leg,0.0432721345768137,0.23617037083514072,0.18322423098120091,-0.3598984181685039,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,excess_long_vs_active,0.004454585740222232,0.04959080919080645,0.08982684116088309,-0.059946393731186154,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,net_spread_fee,-0.1355396857215871,0.0902267943435951,-1.5022110306328156,-0.39160499155913575,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,net_long_fee,-0.05459171902533137,0.25294820544822144,-0.2158217289132194,-0.4208287911009808,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,net_short_leg_fee,-0.08094796669625576,0.23615999648806363,-0.34276747925149614,-0.4616785169887766,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,net_long_excess_fee,-0.12701430699543664,0.049669875514480315,-2.5571698273817502,-0.36124707591580185,174,
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.23839148469670882
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,win_rate,,,,,174,0.5747126436781609
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.9386473190574115
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.8854067468057756
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.824054065863187
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.26085097765011683
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.24646845490688382
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5073194325570006
+CLS_daily,CLS_daily（弱监督当日）,sentiment_cls,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,gross_spread,0.14517268674517364,0.11106174804788738,1.3071348983502258,-0.09783791668106578,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,gross_long,0.1256877196729363,0.2545183867063098,0.493825696836465,-0.25302155223427125,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,gross_short_leg,0.019484967072237375,0.27382037725470465,0.07115966776319455,-0.44866463363356457,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,excess_long_vs_active,0.053265131702830995,0.05762570071175009,0.9243294405957659,-0.045721523791705354,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,net_spread_fee,-0.11905154757629573,0.11135907665134494,-1.0690780774793527,-0.3775790765075838,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,net_long_fee,-0.005782480571023294,0.2546060823929064,-0.02271147851880384,-0.3436700987389052,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,net_short_leg_fee,-0.11326906700527245,0.2737560000010628,-0.4137592126011218,-0.5548217560437423,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,net_long_excess_fee,-0.0782050685411286,0.05772785053423633,-1.354719911054855,-0.24290982633414648,174,
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.2880410451293128
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,win_rate,,,,,174,0.5747126436781609
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.9388144647911929
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.9455799526851129
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.8843944174763056
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.26085357191261827
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.26340086126490037
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5242544331775186
+CLS_5,CLS_5（弱监督 δ=0.5）,sentiment_cls,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,gross_spread,0.09810723451068332,0.1109041721497974,0.8846126580176861,-0.11101657775770613,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,gross_long,0.11054808249927164,0.25719880689916147,0.42981568939631054,-0.250179970933438,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,gross_short_leg,-0.012440847988588308,0.2766611516574115,-0.0449678168187262,-0.475460140885236,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,excess_long_vs_active,0.03812549452916634,0.0637295003137511,0.5982393450673249,-0.05945241421169445,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,net_spread_fee,-0.15360773352792353,0.11098236155014041,-1.3840733913246703,-0.4284848823716759,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,net_long_fee,-0.010550696304086175,0.2572871229259835,-0.04100747905335863,-0.3358642950120826,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,net_short_leg_fee,-0.14305703722383734,0.2765446242272425,-0.5173018192763146,-0.5871886608515005,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,net_long_excess_fee,-0.08297328427419146,0.06375339004188514,-1.3014725055354561,-0.254444958507858,174,
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,avg_spread_pct,,,,,174,0.19465721133072086
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,win_rate,,,,,174,0.5057471264367817
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,avg_TO_long,,,,,174,0.8654929097857302
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,avg_TO_short,,,,,174,0.9302952654239998
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,avg_turnover_total,,,,,174,1.79578817520973
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.24027535476856707
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.25915910562549405
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.49943446039406125
+CLS_8,CLS_8（弱监督 δ=0.8）,sentiment_cls,core,2023_2026,block_5d,n_blocks,,,,,174,174.0
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,gross_spread,0.19647878247549608,0.1249961221462903,1.571879023939202,-0.09363123636433435,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,gross_long,0.14028673243064113,0.254576406977588,0.5510594406456192,-0.2570546373250119,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,gross_short_leg,0.056192050044854946,0.2784804560610585,0.20178094664041527,-0.43725358008146853,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,excess_long_vs_active,0.06786414446053586,0.055827847072515736,1.215596660433385,-0.05103952762929442,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,net_spread_fee,-0.06588462405110279,0.1252181114906502,-0.5261589019893681,-0.2488247800150205,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,net_long_fee,0.009788650672040187,0.2547375622965481,0.03842641259416979,-0.3407720484594503,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,net_short_leg_fee,-0.07567327472314299,0.27848973041462005,-0.27172734380718233,-0.5226017187929346,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,net_long_excess_fee,-0.0626339372980651,0.05588396760332003,-1.1207854414106428,-0.20071794839436286,174,
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,avg_spread_pct,,,,,174,0.38983885411804775
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,win_rate,,,,,174,0.5862068965517241
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_long,,,,,174,0.9317853763770757
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_short,,,,,174,0.939396203234944
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,avg_turnover_total,,,,,174,1.8711815796120195
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.2589247653940495
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.2616375491428529
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5205623145369025
+LEGACY,旧因子（原样，含时点泄漏）,legacy_control,legacy_control,2023_2026,block_5d,n_blocks,,,,,174,174.0
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,gross_spread,0.1650265253070782,0.12503160861934046,1.3198784461735795,-0.12445703383852058,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,gross_long,0.1020926037621267,0.2507469107233465,0.4071539843406776,-0.25384837218862033,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,gross_short_leg,0.06293392154495152,0.27907799191154614,0.22550657296150547,-0.4132784912492429,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,excess_long_vs_active,0.029670015792021377,0.05617972755490308,0.5281267297536392,-0.052194770232877774,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,net_spread_fee,-0.09964882338905028,0.125217078544364,-0.7958085633961267,-0.32564335578368153,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,net_long_fee,-0.02993487926229124,0.25086906456128727,-0.11932471352990656,-0.37042858610680096,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,net_short_leg_fee,-0.06971394412675908,0.27908125748446855,-0.2497980149406443,-0.5082672090856981,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,net_long_excess_fee,-0.10235746723239655,0.056202176328858086,-1.8212367192591996,-0.3018514294959438,174,
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,avg_spread_pct,,,,,174,0.3274335819584885
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,win_rate,,,,,174,0.5977011494252874
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_long,,,,,174,0.9425879078686951
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_short,,,,,174,0.944894478298368
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,avg_turnover_total,,,,,174,1.887482386167063
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.26195929171511495
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.26319020966609236
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5251495013812073
+LEGACY_lag1,旧因子（滞后 1 日）,legacy_control,legacy_control,2023_2026,block_5d,n_blocks,,,,,174,174.0
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,gross_spread,0.17579173668666623,0.1247150019878577,1.4095476396959956,-0.13256957252353108,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,gross_long,0.10495855576308274,0.2499750103293509,0.41987619332346915,-0.25700105497151193,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,gross_short_leg,0.0708331809235835,0.27685433941818727,0.25584999343857234,-0.42520194815479806,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,excess_long_vs_active,0.032535967792977454,0.05628525584764193,0.5780548973793205,-0.0577891245645491,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,net_spread_fee,-0.08872014751844738,0.1248962660141324,-0.7103506802069521,-0.29472230154568835,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,net_long_fee,-0.026861278633515107,0.2501069661346068,-0.10739916224108068,-0.36609873129158843,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,net_short_leg_fee,-0.06185886888493232,0.2768514396680491,-0.22343704970110487,-0.512590971095692,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,net_long_excess_fee,-0.09928386660362037,0.05629109088586331,-1.7637580839378275,-0.294324067694567,174,
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,avg_spread_pct,,,,,174,0.34879312834656
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,win_rate,,,,,174,0.5977011494252874
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_long,,,,,174,0.941082990249473
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_short,,,,,174,0.9452652064018576
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,avg_turnover_total,,,,,174,1.8863481966513307
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.26154729046944014
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.263277876604198
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.5248251670736382
+PROTO_corr_ema31,旧原型（修正时点）,legacy_control,legacy_control,2023_2026,block_5d,n_blocks,,,,,174,174.0
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,gross_spread,0.16897041216471337,0.1268738410167772,1.3317986655922989,-0.12072178945067946,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,gross_long,0.11204971632205075,0.25249520069105036,0.44376968756389645,-0.2589571286908676,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,gross_short_leg,0.056920695842662655,0.27683047379735204,0.2056157151409937,-0.43215743721914013,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,excess_long_vs_active,0.03962712835194545,0.05710958770226452,0.6938787329114994,-0.05560144580283033,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,benchmark_active,0.07242258797010527,0.2503179198812271,0.28932242647457657,-0.3012185462910866,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,net_spread_fee,-0.09365124913459191,0.1270613899818799,-0.7370551286110393,-0.309480149370958,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,net_long_fee,-0.018537075293602455,0.25264272333840326,-0.07337268633212482,-0.3569007803809051,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,net_short_leg_fee,-0.07511417384098948,0.27680102157703956,-0.2713652334555551,-0.51799070288429,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,net_long_excess_fee,-0.0909596632637077,0.05717295312821286,-1.5909561827202918,-0.27428235115424504,174,
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,avg_spread_pct,,,,,174,0.3352587542950662
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,win_rate,,,,,174,0.603448275862069
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_long,,,,,174,0.932402292425173
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,avg_TO_short,,,,,174,0.9404788880526013
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,avg_turnover_total,,,,,174,1.8728811804777743
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_long_pct,,,,,174,0.25910077701518486
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_short_pct,,,,,174,0.26197394778502403
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,avg_cost_spread_pct,,,,,174,0.521074724800209
+PROTO_corr_ema5,旧原型（δ=0.5，修正）,legacy_control,legacy_control,2023_2026,block_5d,n_blocks,,,,,174,174.0
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,gross_spread,0.22085662565306258,0.09089303865446671,2.4298519328048576,-0.0896343578310943,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,gross_long,0.09025461724819647,0.3175931810771295,0.2841831079058261,-0.30059464474119435,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,gross_short_leg,0.13060200840486602,0.32731207746161045,0.3990137162603906,-0.4318224404356078,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,excess_long_vs_active,0.0707195562740799,0.04571093762951615,1.5471036023644231,-0.0403691408053799,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,benchmark_active,0.01953506097411666,0.3147242447997793,0.062070403843670956,-0.3729187581210811,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,net_spread_fee,-0.040529121802731174,0.09120329724438271,-0.4443821991888281,-0.27324344680198986,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,net_long_fee,-0.05369075808176228,0.3176773125515489,-0.16901036353689872,-0.5000713429397515,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,net_short_leg_fee,0.013161636279031164,0.3273815811501502,0.04020273905694992,-0.4968251976870446,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,net_long_excess_fee,-0.07322581905587891,0.04590340211825197,-1.5952155107641377,-0.3005002072879346,221,
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,avg_spread_pct,,,,,221,0.4382075905814734
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,win_rate,,,,,221,0.6561085972850679
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,avg_TO_long,,,,,221,0.9956107810626128
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,avg_TO_short,,,,,221,0.8115546202258284
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,avg_turnover_total,,,,,221,1.807165401288441
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,avg_cost_long_pct,,,,,221,0.285605903432458
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,avg_cost_short_pct,,,,,221,0.23301661136078367
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,avg_cost_spread_pct,,,,,221,0.5186225147932415
+NAR_8,NAR_8（δ=0.8）,attention,core,full_2022_2026,block_5d,n_blocks,,,,,221,221.0
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,gross_spread,0.2208206756817578,0.09247594910148489,2.3878714176745017,-0.08396240553461709,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,gross_long,0.09947276879219595,0.3161414707190189,0.3146463783000669,-0.29721955739961836,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,gross_short_leg,0.12134790688956197,0.3299517359642584,0.3677747187325204,-0.45271301988917334,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,excess_long_vs_active,0.0799377078180793,0.045103005212911225,1.7723366201593205,-0.037412929475646006,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,benchmark_active,0.01953506097411666,0.3147242447997793,0.062070403843670956,-0.3729187581210811,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,net_spread_fee,-0.041533629627231214,0.09277886281150238,-0.4476626288426767,-0.3048637507494055,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,net_long_fee,-0.04473824193435532,0.31623122101489726,-0.1414731973357171,-0.49507895629664145,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,net_short_leg_fee,0.0032046123071241294,0.33001775678156997,0.00971042388257059,-0.5323039808910363,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,net_long_excess_fee,-0.06427330290847194,0.04530538208569166,-1.4186681570614261,-0.2687135684309765,221,
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,avg_spread_pct,,,,,221,0.438136261273329
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,win_rate,,,,,221,0.6787330316742082
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,avg_TO_long,,,,,221,0.9973271836781781
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,avg_TO_short,,,,,221,0.8164515072858489
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,avg_turnover_total,,,,,221,1.8137786909640272
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,avg_cost_long_pct,,,,,221,0.2861329577907763
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,avg_cost_short_pct,,,,,221,0.2344112987746783
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,avg_cost_spread_pct,,,,,221,0.5205442565654546
+NAR_binary,NAR_binary（二值）,attention,core,full_2022_2026,block_5d,n_blocks,,,,,221,221.0
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,gross_spread,0.23225882890294164,0.08503594720946946,2.7313017203279615,-0.04796710456286857,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,gross_long,0.1019482284016513,0.30885002307861215,0.3300897548442217,-0.2997004908778791,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,gross_short_leg,0.13031060050129037,0.3229604923007713,0.4034877441911156,-0.47681236290600015,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,excess_long_vs_active,0.0824131674275347,0.042820104181797616,1.9246372469725956,-0.038674477270442376,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,benchmark_active,0.01953506097411666,0.3147242447997793,0.062070403843670956,-0.3729187581210811,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,net_spread_fee,-0.04442577896419776,0.08548262410205125,-0.5197053720667393,-0.35090487717772656,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,net_long_fee,-0.038575475646883066,0.3089263396280833,-0.12486949378717307,-0.4815797696450428,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,net_short_leg_fee,-0.00585030331731473,0.3229326752904909,-0.018116170226664573,-0.5798970971034643,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,net_long_excess_fee,-0.05811053662099965,0.04308393717938949,-1.3487749826354911,-0.25007879272939393,221,
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,avg_spread_pct,,,,,221,0.4608310097280588
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,win_rate,,,,,221,0.6470588235294118
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,avg_TO_long,,,,,221,0.9722008131889387
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,avg_TO_short,,,,,221,0.9408369219737968
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,avg_turnover_total,,,,,221,1.9130377351627355
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,avg_cost_long_pct,,,,,221,0.27881687311217135
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,avg_cost_short_pct,,,,,221,0.27016052344961317
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,avg_cost_spread_pct,,,,,221,0.5489773965617845
+NAR_5,NAR_5（δ=0.5）,attention,core,full_2022_2026,block_5d,n_blocks,,,,,221,221.0
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,gross_spread,0.14733717171607674,0.09894589440662452,1.4890680669435878,-0.10396202775000996,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,gross_long,0.04430726582156016,0.2741175384787066,0.16163601230135055,-0.32861040090681803,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,gross_short_leg,0.10302990589451658,0.32322222578776005,0.3187587290552535,-0.48787609038429747,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,excess_long_vs_active,0.02477220484744358,0.06731786691518202,0.367988559094655,-0.10724872659031248,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,benchmark_active,0.01953506097411666,0.3147242447997793,0.062070403843670956,-0.3729187581210811,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,net_spread_fee,-0.11625895168714553,0.09934704671361502,-1.1702305758749125,-0.4980134096553813,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,net_long_fee,-0.08177490013788012,0.27421839271570186,-0.29821085058528846,-0.5127770627296637,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,net_short_leg_fee,-0.03448405154926546,0.3232010728042176,-0.10669534989493841,-0.6068751969969339,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,net_long_excess_fee,-0.10130996111199672,0.06740240126049601,-1.5030616004384645,-0.37282440469240985,221,
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,avg_spread_pct,,,,,221,0.29233565816681895
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,win_rate,,,,,221,0.5520361990950227
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,avg_TO_long,,,,,221,0.87261692613499
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,avg_TO_short,,,,,221,0.9500347410195822
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,avg_turnover_total,,,,,221,1.8226516671545725
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,avg_cost_long_pct,,,,,221,0.25016302769730214
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,avg_cost_short_pct,,,,,221,0.2728451536582977
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,avg_cost_spread_pct,,,,,221,0.5230081813555998
+NAR_daily,NAR_daily（当日）,attention,core,full_2022_2026,block_5d,n_blocks,,,,,221,221.0
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_spread,0.08336195997798232,0.092218412187465,0.9039622131914508,-0.1103111391443391,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_long,0.011360983357377057,0.29838684150522643,0.038074679500161746,-0.40494821419377425,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_short_leg,0.07200097662060528,0.3057010727930171,0.23552739270023898,-0.487879222566287,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,excess_long_vs_active,-0.008174077616739554,0.05639726281971546,-0.14493748824068894,-0.16471377609062754,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,benchmark_active,0.01953506097411666,0.3147242447997793,0.062070403843670956,-0.3729187581210811,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,net_spread_fee,-0.1706793812569284,0.09242437428017718,-1.8466923101857022,-0.5622347220841697,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,net_long_fee,-0.11874741877659481,0.29840855216782664,-0.39793570899338904,-0.5677344241884357,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,net_short_leg_fee,-0.05193196248033362,0.3056084851653821,-0.16992971400067733,-0.6069034630322434,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,net_long_excess_fee,-0.13828247975071137,0.056409605755386324,-2.4513995072108323,-0.45893853333482215,221,
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_spread_pct,,,,,221,0.16540071424202843
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,win_rate,,,,,221,0.5384615384615384
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_TO_long,,,,,221,0.9006165887596032
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_TO_short,,,,,221,0.8574914986596158
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_turnover_total,,,,,221,1.7581080874192188
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_long_pct,,,,,221,0.25815159153565836
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_short_pct,,,,,221,0.24589868869233905
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_spread_pct,,,,,221,0.5040502802279975
+LEX_daily,LEX_daily（词典当日）,sentiment_lexicon,core,full_2022_2026,block_5d,n_blocks,,,,,221,221.0
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_spread,0.01613302519702648,0.10794383681192415,0.14945758529165348,-0.19938986267254544,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_long,0.015722085090001565,0.3105906744262308,0.05061995218963266,-0.4020094214031573,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_short_leg,0.00041094010702496224,0.335998960981266,0.0012230398148400067,-0.6183496520167686,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,excess_long_vs_active,-0.003812975884115067,0.0562973756108115,-0.06772919417193601,-0.14246459952232482,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,benchmark_active,0.01953506097411666,0.3147242447997793,0.062070403843670956,-0.3729187581210811,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,net_spread_fee,-0.25012363919330194,0.10794613220649496,-2.317115343371723,-0.6876940161597302,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,net_long_fee,-0.11875340884296695,0.31065924856688426,-0.3822625896083683,-0.5613830583530635,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,net_short_leg_fee,-0.13137023035033502,0.33599652997804397,-0.39098686631948115,-0.7296819329584928,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,net_long_excess_fee,-0.13828846981708356,0.056256447972734214,-2.458179902934998,-0.4589937044080701,221,
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_spread_pct,,,,,221,0.0320099706290208
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,win_rate,,,,,221,0.4751131221719457
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_TO_long,,,,,221,0.9303450273503893
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_TO_short,,,,,221,0.9117796972460374
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_turnover_total,,,,,221,1.8421247245964265
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_long_pct,,,,,221,0.2668164562162073
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_short_pct,,,,,221,0.2614705763042855
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_spread_pct,,,,,221,0.5282870325204928
+LEX_5,LEX_5（词典 δ=0.5）,sentiment_lexicon,core,full_2022_2026,block_5d,n_blocks,,,,,221,221.0
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_spread,0.029229604210542524,0.11237688134882531,0.26010335809028096,-0.19102688897050413,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_long,0.04375204186332141,0.31044954932321744,0.14093124618380418,-0.39817213551762043,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,gross_short_leg,-0.014522437652778844,0.33722330781316623,-0.04306475061571009,-0.6264894662747201,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,excess_long_vs_active,0.024216980889204757,0.05907670874613134,0.40992434079683926,-0.13291893037774727,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,benchmark_active,0.01953506097411666,0.3147242447997793,0.062070403843670956,-0.3729187581210811,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,net_spread_fee,-0.22780431021156453,0.11246468732147412,-2.025563006816517,-0.6616863162021163,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,net_long_fee,-0.08390243977504978,0.31053612337617054,-0.27018576410002343,-0.5430187202224991,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,net_short_leg_fee,-0.1439018704365147,0.3372252365469927,-0.4267233138005726,-0.7395798512055618,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,net_long_excess_fee,-0.10343750074916638,0.059142490969426316,-1.7489540777482362,-0.40540245463480595,221,
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_spread_pct,,,,,221,0.057995246449489134
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,win_rate,,,,,221,0.5067873303167421
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_TO_long,,,,,221,0.8833854399152591
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_TO_short,,,,,221,0.8947988113208956
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_turnover_total,,,,,221,1.7781842512361548
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_long_pct,,,,,221,0.2532827016634348
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_short_pct,,,,,221,0.25670522377725374
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,avg_cost_spread_pct,,,,,221,0.5099879254406886
+LEX_8,LEX_8（词典 δ=0.8）,sentiment_lexicon,core,full_2022_2026,block_5d,n_blocks,,,,,221,221.0
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,gross_spread,0.2070569310685504,0.07518993885471,2.753785070481941,-0.0402320615497318,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,gross_long,0.04180806909931709,0.3683110055495885,0.11351295092833753,-0.30059464474119435,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,gross_short_leg,0.16524886196923336,0.37195475073256684,0.4442714110890501,-0.4318224404356078,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,excess_long_vs_active,0.053101365129048984,0.03890602596485262,1.364862224094034,-0.032410680141467196,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,benchmark_active,-0.01129329602973191,0.36426330196495454,-0.03100311222352678,-0.3729187581210811,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,net_spread_fee,-0.06281748892858867,0.07566691093161242,-0.8301843983741186,-0.27324344680198986,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,net_long_fee,-0.10636856652486794,0.36838760759454,-0.28874089228848554,-0.5000713429397515,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,net_short_leg_fee,0.0435510775962793,0.37207948113575884,0.11704778092933597,-0.47060754822432527,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,net_long_excess_fee,-0.09507527049513605,0.03912560409890451,-2.4300013427217113,-0.26677856213592765,145,
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,avg_spread_pct,,,,,145,0.4108272441836317
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,win_rate,,,,,145,0.6482758620689655
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,avg_TO_long,,,,,145,0.994109157484087
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,avg_TO_short,,,,,145,0.8158634092248931
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,avg_turnover_total,,,,,145,1.8099725667089799
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,avg_cost_long_pct,,,,,145,0.2940012611590973
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,avg_cost_short_pct,,,,,145,0.24146385788284533
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,avg_cost_spread_pct,,,,,145,0.5354651190419426
+NAR_8,NAR_8（δ=0.8）,attention,core,dev_2022_2024,block_5d,n_blocks,,,,,145,145.0
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,gross_spread,0.20148626774257175,0.1354004975157333,1.4880762732733637,-0.11123892172705785,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,gross_long,0.18428532642947515,0.17608128480779964,1.0465923543812767,-0.16279549954344097,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,gross_short_leg,0.01720094131309665,0.23377284001684828,0.07357972513768904,-0.2304252154334765,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,excess_long_vs_active,0.12390332279591683,0.06397334907537902,1.9367959406021256,-0.036509066987633454,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,benchmark_active,0.06038200363355827,0.1885481918153941,0.32024705754101196,-0.19063132814535744,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,net_spread_fee,-0.04266151878714313,0.13539005099007012,-0.3151008399448202,-0.2432012512252193,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,net_long_fee,0.04949180870437114,0.1758193958305679,0.2814923147163182,-0.200687251410691,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,net_short_leg_fee,-0.09215332749151425,0.23386011232056506,-0.39405320803572763,-0.32189940275528195,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,net_long_excess_fee,-0.010890194929187138,0.06398681864576486,-0.17019434876854805,-0.05919845470093055,77,
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,avg_spread_pct,,,,,77,0.3997743407590709
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,win_rate,,,,,77,0.6493506493506493
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,avg_TO_long,,,,,77,0.9982421403025914
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,avg_TO_short,,,,,77,0.808893803678799
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,avg_turnover_total,,,,,77,1.8071359439813905
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,avg_cost_long_pct,,,,,77,0.2674474558037777
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,avg_cost_short_pct,,,,,77,0.21697275556470433
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,avg_cost_spread_pct,,,,,77,0.48442021136848185
+NAR_8,NAR_8（δ=0.8）,attention,core,holdout_2025_2026,block_5d,n_blocks,,,,,77,77.0
